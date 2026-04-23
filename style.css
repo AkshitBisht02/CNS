@@ -1,0 +1,93 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+
+    min-height: 100vh;
+}
+h2{
+    margin-left: 600px;
+    margin-bottom: 25px;
+}
+
+#map {
+    width: 100%;
+    max-width: 1400px;
+    height: 600px;
+    margin-left: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+    transition: box-shadow 0.4s ease;
+}
+
+#map:hover {
+    box-shadow: 0 14px 60px rgba(0, 0, 0, 0.9);
+}
+
+.leaflet-popup-content-wrapper {
+    border-radius: 10px;
+}
+
+.leaflet-popup-content {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ONLY YOUR ADDED PART */
+
+#infoBox {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,0.85);
+    padding: 12px 20px;
+    border-radius: 10px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+    z-index: 9999;
+}
+
+#infoBox button {
+    background: #ff5c5c;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+#infoBox button:hover {
+    background: #ff2e2e;
+}
+
+.hidden {
+    display: none;
+}
+
+/* 🔍 SEARCH BAR UI */
+#searchContainer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+#searchContainer input {
+    padding: 10px;
+    width: 220px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}

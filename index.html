@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Campus Navigation</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+<body>
+
+    <h2>Campus Navigation System</h2>
+
+    <!-- 🔍 SEARCH BAR -->
+    <div id="searchContainer">
+        <input type="text" id="sourceInput" placeholder="Enter Source..." />
+        <input type="text" id="destInput" placeholder="Enter Destination..." />
+    </div>
+
+    <div id="map"></div>
+
+    <div id="infoBox" class="hidden">
+        <span id="infoText"></span>
+        <button id="clearBtn">Clear</button>
+    </div>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="map_data.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
